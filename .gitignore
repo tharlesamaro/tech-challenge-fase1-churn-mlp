@@ -38,9 +38,7 @@ data/processed/*
 !data/processed/.gitkeep
 mlruns/
 mlartifacts/
-models/*.pt
-models/*.joblib
-models/*.pkl
+models/*
 !models/.gitkeep
 
 # OS / IDE
